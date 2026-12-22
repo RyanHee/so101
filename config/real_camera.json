@@ -1,0 +1,48 @@
+{
+ "description": "Overhead camera: position in meters relative to robot base, orientation columns = image right/up/back, focal length in pixels; joint_offset_deg = real/sim joint zero offsets",
+ "pos": [
+  0.24024,
+  -0.18329,
+  0.69372
+ ],
+ "R": [
+  [
+   0.017046,
+   0.993858,
+   -0.109345
+  ],
+  [
+   -0.999649,
+   0.019157,
+   0.018279
+  ],
+  [
+   0.020261,
+   0.108995,
+   0.993836
+  ]
+ ],
+ "f": 508.96,
+ "joint_offset_deg": [
+  0.0,
+  -2.047,
+  -7.021,
+  -29.5,
+  -9.3
+ ],
+ "wrist": {
+  "description": "Wrist camera position in gripper coordinates (meters), orientation (wxyz quaternion), and focal length (pixels), fitted from recorded tube images",
+  "pos": [
+   -0.00548,
+   0.09133,
+   -0.00176
+  ],
+  "quat": [
+   0.95935,
+   -0.28041,
+   -0.01489,
+   0.02825
+  ],
+  "f": 560.38
+ }
+}
